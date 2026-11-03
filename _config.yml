@@ -1,5 +1,5 @@
 title: The Swarf Factory
-email: mail@emilcarr.scot
+email: hello@theswarffactory.studio
 description: >- # ignore newlines
   Shared studio space for interdisciplinary artists in Glasgow, Scotland.
   The Swarf Factory Limited is a registered company in Scotland: SC903648
@@ -25,6 +25,9 @@ minima:
     - title: The Swarf Factory on LinkedIn
       icon: linkedin
       url: "https://www.linkedin.com/company/146630295/"
+    - title: The Swarf Factory bu E-mail
+      icon: square-envelope
+      url: "mailto:hello@theswarffactory.studio"
 
 show_downloads: false
 list_posts: true
