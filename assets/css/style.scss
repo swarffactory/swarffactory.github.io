@@ -4,3 +4,62 @@
 @import
   "minima/skins/{{ site.minima.skin | default: 'classic' }}",
   "minima/initialize"; 
+
+// Site-specific
+@import "headshot.scss";
+@import "hero.scss";
+
+{% if site.logo %}
+.site-title::before {
+  content: "";
+  display: inline-block;
+  width: 37px;
+  height: 37px;
+  margin-right: 0.4rem;
+  background: url("{{ site.logo | relative_url }}") no-repeat center / contain;
+  vertical-align: middle;
+}
+{% endif %}
+
+.page-content:has(.hero) {
+  padding-top: 0;
+  
+  .page-heading {
+    display: none;
+  }
+}
+
+.site-nav {                         // lazy hide nav links without any layout overrides
+  display: none;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: flex-start;
+  
+  > * { flex: 1 1 18rem; }          // Wrap on narrow screens
+  
+  .headshot {
+    flex: 0 0 auto;                 // don't grow or shrink, size to its own width
+    width: 10rem;                   // img is width: 100%, so the figure needs a definite width
+  }
+  
+  > p,
+  .text {
+    flex: 1 1 15rem;                // take all remaining space
+    min-width: 0;                   // lets long words/code wrap instead of overflowing
+    margin-top: 2em;
+    padding: 0 2em;
+  }
+  
+  &:nth-of-type(even) {
+    flex-direction: row-reverse;
+  }
+}
+
+hr {
+  border: 1px solid #e7e7e7;
+}

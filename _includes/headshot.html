@@ -1,0 +1,12 @@
+<figure class="headshot">
+    <img 
+        src="{{ include.image | relative_url }}" 
+        alt="Headshot{% if include.alt %} of {{ include.alt }}{% endif %}"
+        loading="lazy"
+    />
+    <figcaption>
+        <p class="name">{{ include.name }}</p>
+        {% if include.role %}<p class="role">{{ include.role }}</p>{% endif %}
+        {% if include.href %}<a href="{{ include.href }}" target="_blank" >{{ include.link_text | default: "Website" }}</a>{% endif %}
+    </figcaption>
+</figure>  

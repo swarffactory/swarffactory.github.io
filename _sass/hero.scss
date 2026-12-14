@@ -1,0 +1,20 @@
+body { overflow-x: clip; }          // 100vw used in hero includes the scrollbar width on desktop
+
+.page-content:has(.post-content > p:first-child > img.hero) {
+  padding-top: 0;
+  
+  .post-header,       // title (and date/author on posts) in the page and post layouts
+  .page-heading {     // title in the home layout
+    display: none;
+  }
+}
+
+img.hero {
+  display: block;
+  width: 100vw;
+  max-width: none;                  // minima sets img { max-width: 100% }
+  margin-left: calc(50% - 50vw);    // pull out to the left edge of the viewport
+  height: 40vh;
+  min-height: 12rem;
+  object-fit: cover;
+}
