@@ -1,6 +1,6 @@
 ---
 layout: home
-title: Home
+title: The Swarf Factory
 ---
 
 ![Photograph of the front of The Swarf Factory: two garages, with a pillar in the middle. The left garage has two windows with white text: "SWARF FACTORY", "Interdisciplinary space for artists and makers", "Vacancies Available". The right garage has a door, through which bikes and tools are visible.](/media/hero.jpg){:.hero}
