@@ -71,7 +71,7 @@ Shemp is our self-described Workshop Goblin. They use The Swarf Factory as an es
     link_text="Instagram" 
 %}
 
-Keir is our artist-in-residence and chief moocher, working in silver and aluminium creating bespoke jeweller pieces on commission, as well as VFX for local DJs and installations. He met Emil in Year 1 Product Design Engineering at the Glasgow School of Art, and is now a Year 3 Product Design student. 
+Keir is our artist-in-residence and chief moocher, working in silver and aluminium creating bespoke jewellery pieces on commission, as well as VFX for local DJs and installations. He met Emil in Year 1 Product Design Engineering at the Glasgow School of Art, and is now a Year 3 Product Design student. 
 </div>
 
 {% if site.categories.gallery %}
